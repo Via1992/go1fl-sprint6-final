@@ -24,7 +24,7 @@ func New(logger *log.Logger, service service) *Handler {
 }
 
 func (h *Handler) HandleRoot(w http.ResponseWriter, r *http.Request) {
-	filepath := filepath.Join("../index.html")
+	filepath := filepath.Join("index.html")
 	http.ServeFile(w, r, filepath)
 }
 
