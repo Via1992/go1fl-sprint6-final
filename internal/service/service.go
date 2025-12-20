@@ -29,13 +29,13 @@ func (s *Service) ConvertString(input string) (string, error) {
 	}
 
 	if mrs {
-		text := s.converter.ToText(input)
+		text := morse.ToText(input)
 
 		os.WriteFile(time.Now().String()+".txt", []byte(text), 0644)
 
 		return text, nil
 	} else {
-		morse := s.converter.ToMorse(input)
+		morse := morse.ToMorse(input)
 
 		os.WriteFile(time.Now().String()+".txt", []byte(morse), 0644)
 
